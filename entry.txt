@@ -1,0 +1,1 @@
+I asked Rust for one simple loop; the borrow checker filed a restraining order against my variables.
